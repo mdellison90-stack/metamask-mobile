@@ -348,7 +348,7 @@
     "appium-adb": "^9.11.4",
     "appwright": "^0.1.45",
     "asyncstorage-down": "4.2.0",
-    "axios": "^1.8.2",
+    "axios": "^1.13.5",
     "base-64": "1.0.0",
     "bignumber.js": "^9.0.1",
     "bitcoin-address-validation": "2.2.3",
